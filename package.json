@@ -1,6 +1,6 @@
 {
-  "name": "@skyson/money-formatter",
-  "version": "1.0.6",
+  "name": "fmt-money",
+  "version": "1.0.7",
   "type": "module",
   "types": "index.d.ts",
   "description": "A utility for formatting money values with commas and decimals.",
@@ -9,11 +9,6 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "npx rollup -c"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/zzdream/money-formatter.git"
-  },
-  "homepage": "https://github.com/zzdream/money-formatter#readme",
   "keywords": [
     "money",
     "formatter"
